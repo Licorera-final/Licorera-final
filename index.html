@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Licorería El Roble | Inicio, Conócenos y Servicios</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#inicio" class="logo">El Roble <span>Licorería</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+        <li><a href="#conocenos" class="nav-link">Conócenos</a></li>
+        <li><a href="#servicios" class="nav-link">Servicios</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Sección Inicio -->
+    <section id="inicio" class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">Selección Premium · Tradición y Calidad</p>
+        <h1>Los mejores licores y vinos para cada ocasión</h1>
+        <p class="hero-text">
+          Descubre una cuidada selección de destilados, vinos de reserva y cervezas artesanales
+          pensada para acompañar tus mejores momentos.
+        </p>
+        <div class="hero-actions">
+          <a href="#servicios" class="btn btn-primary">Ver Servicios</a>
+          <a href="#conocenos" class="btn btn-outline">Conócenos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Conócenos -->
+    <section id="conocenos" class="section about">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Nuestra Historia</p>
+          <h2>Conócenos</h2>
+          <p class="section-subtitle">
+            En <strong>Licorería El Roble</strong> combinamos pasión por las buenas bebidas con un trato
+            cercano y honesto.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <h3>Más que una tienda, una experiencia</h3>
+            <p>
+              Nacimos con el objetivo de acercar etiquetas nacionales e importadas de excelente calidad
+              a precios justos. Seleccionamos cada botella pensando tanto en conocedores como en quienes
+              buscan el regalo ideal o la bebida perfecta para compartir.
+            </p>
+            <p>
+              Trabajamos directamente con distribuidores autorizados para garantizar la autenticidad y
+              conservación óptima de cada producto.
+            </p>
+          </div>
+
+          <div class="about-cards">
+            <article class="info-card">
+              <h4>100% Originales</h4>
+              <p>Productos sellados y verificados directamente de bodegas y distribuidores oficiales.</p>
+            </article>
+            <article class="info-card">
+              <h4>Selección Curada</h4>
+              <p>Whisky, ron, tequila, ginebra, vinos tintos y blancos, y cervezas artesanales.</p>
+            </article>
+            <article class="info-card">
+              <h4>Atención Cercana</h4>
+              <p>Te ayudamos a elegir la opción adecuada según tu presupuesto y ocasión.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Servicios -->
+    <section id="servicios" class="section services">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Lo que ofrecemos</p>
+          <h2>Nuestros Servicios</h2>
+          <p class="section-subtitle">
+            Soluciones prácticas para compras personales, celebraciones y pedidos especiales.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon">🍾</div>
+            <h3>Venta al Detal y Mayor</h3>
+            <p>
+              Adquiere desde una botella para tu fin de semana hasta cajas completas con precios
+              especiales por volumen.
+            </p>
+            <button class="btn btn-small service-btn" data-service="Venta al Detal y Mayor"
+              data-detail="Ofrecemos descuentos escalonados a partir de 6 botellas y atención rápida en tienda.">
+              Más detalles
+            </button>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">🥂</div>
+            <h3>Eventos y Celebraciones</h3>
+            <p>
+              Armamos paquetes a medida para bodas, cumpleaños, reuniones corporativas y fechas
+              especiales.
+            </p>
+            <button class="btn btn-small service-btn" data-service="Eventos y Celebraciones"
+              data-detail="Calculamos la cantidad ideal de bebidas según el número de invitados y el tipo de evento.">
+              Más detalles
+            </button>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">🚚</div>
+            <h3>Entrega a Domicilio</h3>
+            <p>
+              Recibe tu pedido en casa de forma segura, rápida y bien embalado dentro de nuestra zona
+              de cobertura.
+            </p>
+            <button class="btn btn-small service-btn" data-service="Entrega a Domicilio"
+              data-detail="Entregas en el mismo día para pedidos realizados antes de las 6:00 p. m.">
+              Más detalles
+            </button>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">🎁</div>
+            <h3>Asesoría y Regalos</h3>
+            <p>
+              ¿No sabes qué regalar? Preparamos estuches y recomendaciones de maridaje para cada gusto.
+            </p>
+            <button class="btn btn-small service-btn" data-service="Asesoría y Regalos"
+              data-detail="Incluye presentación para regalo y tarjeta personalizada sin costo adicional.">
+              Más detalles
+            </button>
+          </article>
+        </div>
+
+        <!-- Cuadro informativo dinámico controlado por JS -->
+        <div class="service-notice" id="serviceNotice" aria-live="polite" hidden>
+          <div>
+            <strong id="noticeTitle"></strong>
+            <p id="noticeText"></p>
+          </div>
+          <button class="close-notice" id="closeNotice" aria-label="Cerrar aviso">&times;</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> Licorería El Roble. Todos los derechos reservados.</p>
+      <p class="legal-note">Prohibida la venta a menores de 18 años. El exceso de alcohol es perjudicial para la salud.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
