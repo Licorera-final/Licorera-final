@@ -193,6 +193,27 @@ a {
   gap: 1rem;
 }
 
+.hero-highlights {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 1rem;
+  margin-top: 2.5rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--border);
+}
+
+.highlight-item strong {
+  display: block;
+  color: var(--accent);
+  font-size: 0.92rem;
+  margin-bottom: 0.2rem;
+}
+
+.highlight-item span {
+  color: var(--text-muted);
+  font-size: 0.86rem;
+}
+
 /* Secciones generales */
 .section {
   padding: 5rem 0;
