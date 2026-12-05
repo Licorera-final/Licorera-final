@@ -1,3 +1,4 @@
+// Interactividad de navegación y sección Servicios - Licorería El Roble
 document.addEventListener("DOMContentLoaded", () => {
   const menuToggle = document.getElementById("menuToggle");
   const navLinks = document.getElementById("navLinks");
