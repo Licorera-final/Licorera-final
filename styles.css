@@ -320,9 +320,14 @@ a {
   transition: transform 0.2s ease, border-color 0.2s ease;
 }
 
-.service-card:hover {
+.service-card:hover,
+.service-card.active {
   transform: translateY(-4px);
   border-color: var(--accent);
+}
+
+.service-card.active {
+  box-shadow: 0 0 0 1px rgba(212, 163, 115, 0.35);
 }
 
 .service-icon {
@@ -367,6 +372,14 @@ a {
 .service-notice p {
   color: var(--text-muted);
   font-size: 0.95rem;
+}
+
+.notice-meta {
+  display: inline-block;
+  margin-top: 0.45rem;
+  font-size: 0.82rem;
+  color: var(--accent);
+  opacity: 0.9;
 }
 
 .close-notice {
